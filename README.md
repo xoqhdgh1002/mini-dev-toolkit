@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mini Dev Toolkit
+
+A lightweight collection of everyday developer tools built with Next.js 14 and Tailwind CSS.
+
+## Features
+
+- **JSON Formatter** - Paste raw JSON and instantly format it with syntax-friendly indentation. Validates input and reports parse errors with a single click.
+- **Color Palette Generator** - Generates harmonious 5-color palettes using evenly-spaced hues on the color wheel. Click any swatch to copy its hex value to the clipboard.
+- **Password Generator** - Creates cryptographically random passwords with configurable length (8–64 characters) and character sets (uppercase, lowercase, numbers, symbols). Displays a real-time strength indicator.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [Next.js 14](https://nextjs.org/) (App Router)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- React 18 (Server + Client Components)
 
-## Learn More
+## Directory Structure
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/
+│   ├── layout.tsx       # Root layout (metadata, fonts, dark background)
+│   ├── page.tsx         # Main page with tab navigation
+│   └── globals.css      # Global styles
+└── components/
+    ├── JsonFormatter.tsx
+    ├── ColorPalette.tsx
+    └── PasswordGenerator.tsx
+```
